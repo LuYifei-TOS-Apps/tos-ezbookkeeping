@@ -1,0 +1,33 @@
+{
+  "id": "ezbookkeeping",
+  "recipe": "ezbookkeeping-v1",
+  "version": "2.2.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-ezbookkeeping#readme",
+  "official": "https://ezbookkeeping.mayswind.net/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "ezBookkeeping",
+      "auth": "MaysWind and ezBookkeeping contributors",
+      "descript": "Keep household accounts, categorize income and expenses, and track transactions on your NAS.",
+      "important": "Open port 19258 on a trusted network and create your local account.",
+      "release_note": "Initial TOS package for ezBookkeeping 2.2.0."
+    },
+    "zh-cn": {
+      "name": "ezBookkeeping",
+      "auth": "MaysWind 与 ezBookkeeping 贡献者",
+      "descript": "在 NAS 上管理家庭账户，分类记录收入、支出和交易。",
+      "important": "请在可信网络访问 19258 端口，并创建本地账号。",
+      "release_note": "首次发布 ezBookkeeping 2.2.0 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "ezBookkeeping",
+      "auth": "MaysWind 與 ezBookkeeping 貢獻者",
+      "descript": "在 NAS 管理家庭帳戶，分類記錄收入、支出與交易。",
+      "important": "請於可信網絡使用 19258 連接埠，並建立本機帳戶。",
+      "release_note": "首次發佈 ezBookkeeping 2.2.0 的 TOS 安裝套件。"
+    }
+  }
+}
